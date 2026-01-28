@@ -1,0 +1,18 @@
+2026-01-28 03:42:40,498 - mcp_cad_server - INFO - 启动 CAD MCP 服务器
+2026-01-28 03:42:40,498 - mcp_cad_server - INFO - 启动 CAD MCP 服务器
+2026-01-28 03:42:40,498 - mcp_cad_server - INFO - 配置文件加载成功
+2026-01-28 03:42:40,498 - cad_controller_mock - INFO - 模拟CAD控制器已初始化 (平台: linux)
+2026-01-28 03:42:40,498 - nlp_processor - INFO - 自然语言处理器已初始化
+2026-01-28 03:42:40,498 - mcp_cad_server - INFO - CAD服务已初始化
+2026-01-28 03:42:40,511 - mcp_cad_server - INFO - 服务器正在使用 stdio 传输运行
+2026-01-28 03:43:23,932 - mcp_cad_server - INFO - 启动 CAD MCP 服务器
+2026-01-28 03:43:23,932 - mcp_cad_server - INFO - 启动 CAD MCP 服务器
+2026-01-28 03:43:23,932 - mcp_cad_server - INFO - 配置文件加载成功
+2026-01-28 03:43:23,932 - cad_controller_mock - INFO - 模拟CAD控制器已初始化 (平台: linux)
+2026-01-28 03:43:23,932 - nlp_processor - INFO - 自然语言处理器已初始化
+2026-01-28 03:43:23,932 - mcp_cad_server - INFO - CAD服务已初始化
+2026-01-28 03:43:23,960 - mcp_cad_server - INFO - 服务器正在使用 stdio 传输运行
+2026-01-28 03:43:23,967 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-01-28 03:43:23,969 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2026-01-28 03:43:23,974 - cad_controller_mock - INFO - 创建模拟实体: line, 属性: {'start_point': [0, 0, 0], 'end_point': [10, 10, 0], 'layer': '0', 'color': 7, 'lineweight': None}
+2026-01-28 03:43:23,974 - cad_controller_mock - INFO - 模拟绘制直线: [0, 0, 0] -> [10, 10, 0]

@@ -17,7 +17,11 @@ sys.dont_write_bytecode = True
 
 from nlp_processor import NLPProcessor
 
-from cad_controller import CADController
+# 根据平台选择控制器
+if sys.platform == "win32":
+    from cad_controller import CADController
+else:
+    from cad_controller_mock import CADController
 
 
 # 配置Windows环境下的UTF-8编码
